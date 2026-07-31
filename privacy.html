@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>プライバシーポリシー | Lumora</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+    color: #1c1c1e;
+    background: #fafafa;
+  }
+  h1 {
+    font-size: 1.6rem;
+    margin-bottom: 4px;
+  }
+  .updated {
+    color: #6b6b6f;
+    font-size: 0.85rem;
+    margin-bottom: 32px;
+  }
+  h2 {
+    font-size: 1.15rem;
+    margin-top: 40px;
+    border-left: 4px solid #6c5ce7;
+    padding-left: 10px;
+  }
+  h3 {
+    font-size: 1.0rem;
+    margin-top: 24px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 0.92rem;
+  }
+  th, td {
+    border: 1px solid #e0e0e2;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: #f0eefc;
+  }
+  ul {
+    padding-left: 1.3em;
+  }
+  a {
+    color: #6c5ce7;
+  }
+  .footer-note {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid #e0e0e2;
+    font-size: 0.85rem;
+    color: #6b6b6f;
+  }
+</style>
+</head>
+<body>
+
+<h1>プライバシーポリシー</h1>
+<p class="updated">最終更新日: 2026年7月31日</p>
+
+<p>
+本プライバシーポリシーは、Lumora(以下「本アプリ」といいます)における、
+利用者の情報の取得・利用・保存の方針について定めるものです。
+本アプリをご利用いただくことで、本ポリシーの内容に同意いただいたものとみなします。
+</p>
+
+<h2>1. 運営者情報</h2>
+<p>
+本アプリは「Lumora」の名称で個人により開発・運営されています。
+本ポリシーに関するお問い合わせは、本ページ末尾の連絡先までご連絡ください。
+</p>
+
+<h2>2. 取得する情報とその利用目的</h2>
+<p>
+本アプリは、氏名・電話番号・メールアドレス等、利用者個人を直接特定できる情報を取得しません。
+ログイン機能は設けておらず、端末ごとに生成される匿名の識別子のみを用いてサーバー側のデータを区別します。
+</p>
+
+<table>
+<tr>
+  <th>情報の種類</th>
+  <th>保存場所</th>
+  <th>利用目的</th>
+</tr>
+<tr>
+  <td>ヘルスケアデータ<br>(睡眠・歩数・心拍・安静時心拍)</td>
+  <td>端末内のみ<br>(Appleの HealthKit)</td>
+  <td>集中しやすい時間帯のAI予測の根拠として利用します。生の数値をサーバーへ送信することはなく、予測に必要な要約値のみをAI分析リクエストに含める場合があります。</td>
+</tr>
+<tr>
+  <td>チェックイン内容・勉強記録<br>(朝夕の回答、勉強セッションの開始/休憩/再開/終了時刻)</td>
+  <td>サーバー<br>(匿名の端末識別子に紐付け)</td>
+  <td>AIによる集中予測・振り返りの生成、および履歴・レポート表示のために保存・送信されます。</td>
+</tr>
+<tr>
+  <td>Study Mapの位置情報<br>(任意機能)</td>
+  <td>オプトイン時のみ・ぼかし処理後の座標を一時保存</td>
+  <td>「近くで勉強中の人」の匿名クラスタ表示のために使用します。位置情報の利用許可を得た上で、正確な位置がわからない形にぼかした座標のみをサーバーへ送信します。一定時間経過後、自動的に失効・削除されます。</td>
+</tr>
+<tr>
+  <td>お住まいの都道府県</td>
+  <td>端末内のみ</td>
+  <td>気温・気圧・天気の取得にのみ使用します。市区町村・番地等の詳細な位置情報は取得せず、サーバーに送信されることもありません。</td>
+</tr>
+<tr>
+  <td>匿名デバイス識別子</td>
+  <td>端末のKeychain</td>
+  <td>ログイン機能を設けない代わりに、ランダムなUUIDを用いてサーバー上のデータを本人の端末と紐付けます。氏名・メールアドレス等とは一切紐付きません。アプリを削除すると失効します。</td>
+</tr>
+<tr>
+  <td>購入・サブスクリプション情報</td>
+  <td>Apple(App Store)が管理</td>
+  <td>有料プランの購入・トライアル状況の確認に使用します。決済情報(クレジットカード番号等)は Apple が管理し、本アプリの開発者に共有されることはありません。</td>
+</tr>
+</table>
+
+<h2>3. 第三者への提供</h2>
+<p>
+本アプリは、利用者個人を特定できる情報を第三者(広告事業者等)に提供・販売することはありません。
+AI分析機能の提供にあたり、要約された記録データをクラウド上のAI処理サービス(Amazon Web Services 上で稼働する Amazon Bedrock)へ送信して分析結果を生成しますが、
+氏名・メールアドレス等の個人を特定できる情報を含めることはありません。
+</p>
+
+<h2>4. 外部サービス</h2>
+<ul>
+  <li><strong>Apple HealthKit</strong>: 睡眠・歩数・心拍・安静時心拍の読み取りに使用します。書き込みは行いません。</li>
+  <li><strong>Open-Meteo(気象データAPI)</strong>: 設定した都道府県に対応するおおよその地点の気温・気圧・天気を取得します。</li>
+  <li><strong>Amazon Web Services(API Gateway・Lambda・Amazon Bedrock・DynamoDB 等)</strong>: チェックイン内容やStudy Mapの位置情報(ぼかし後)の保存、AI分析結果の生成に使用します。</li>
+  <li><strong>Apple StoreKit</strong>: サブスクリプションの購入・トライアル管理に使用します。決済情報自体はAppleが管理します。</li>
+</ul>
+
+<h2>5. データの保管期間・削除</h2>
+<p>
+利用者は、アプリ内の設定画面から、保存されているすべてのローカルデータをいつでも削除できます。
+Study Mapの位置情報は、送信後一定時間で自動的に失効・削除されます。
+サーバーに保存されたチェックイン・勉強記録の削除をご希望の場合は、本ページ末尾の連絡先までご連絡ください。
+</p>
+
+<h2>6. 対象年齢</h2>
+<p>
+本アプリは、児童を主な対象としたサービスではありません。
+本アプリは13歳未満の児童から意図的に個人情報を収集することはありません。
+</p>
+
+<h2>7. お子様の利用について</h2>
+<p>
+保護者の方が未成年の学習管理のために本アプリの利用を許可する場合は、本ポリシーの内容を保護者の方が確認の上でご利用ください。
+</p>
+
+<h2>8. プライバシーポリシーの変更</h2>
+<p>
+本ポリシーの内容は、法令の変更やサービス内容の変更に応じて更新されることがあります。
+重要な変更がある場合は、アプリ内での通知等により周知するよう努めます。
+</p>
+
+<h2>9. お問い合わせ</h2>
+<p>
+本ポリシーに関するお問い合わせ、または保存データの削除依頼は、以下のメールアドレスまでご連絡ください。
+</p>
+<p><strong>Lumora サポート窓口</strong><br>
+メール: <a href="mailto:nichikaa.app@gmail.com">nichikaa.app@gmail.com</a></p>
+
+<div class="footer-note">
+  <p><a href="./terms.html">利用規約はこちら</a></p>
+</div>
+
+</body>
+</html>
